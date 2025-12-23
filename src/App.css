@@ -1,0 +1,194 @@
+/* Global Styles */
+body {
+  background-color: #000;
+  color: #FFD700;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: #000 !important;
+}
+
+.design .nav-link:hover {
+  color: rgb(209, 172, 6) !important;
+}
+
+.search-btn {
+  border: none;
+  background: none;
+  color: rgb(218, 198, 18);
+}
+
+.cart-btn {
+  border: none;
+  background: none;
+  color: rgb(214, 183, 3);
+  font-size: 1.5rem;
+}
+
+.cart {
+  border: none;
+  background: rgb(231, 184, 29);
+  color: black;
+  padding: 7px;
+  border-radius: 5px;
+}
+
+/* Truck Marquee */
+.truck-marquee {
+  font-size: 2rem;
+  color: yellow;
+}
+
+/* Carousel Styles */
+.carousel-item img {
+  margin-left: 30px;
+  margin-right: 30px;
+  width: 80%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+}
+
+.hero iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* Card Styles */
+.card {
+  background-color: #222;
+  border: none;
+}
+
+.card-body,
+.footer {
+  color: #FFD700;
+}
+
+/* Menu Styles */
+.yellow-theme {
+  color: #FFD700;
+}
+
+.dish-card {
+  border: none;
+  transition: all 0.3s ease;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dish-card:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+.dish-img {
+  border-radius: 8px 8px 0 0;
+  max-height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.dish-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.btn-add-cart {
+  background: linear-gradient(45deg, #ffd700, #ffa500);
+  color: black;
+  border: none;
+  padding: 10px 25px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add-cart:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #ffa500, #ffd700);
+}
+
+/* Button Styles */
+.btn-yellow {
+  background-color: #FFD700;
+  color: #000;
+}
+
+.btn-yellow:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Form Styles */
+.form-control {
+  background-color: #333;
+  border: 1px solid #555;
+  color: #fff;
+}
+
+.form-control:focus {
+  background-color: #444;
+  border-color: #ffd700;
+  color: #fff;
+  box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25);
+}
+
+.form-label {
+  color: #ffd700;
+}
+
+/* Footer */
+.footer {
+  background-color: #111;
+  color: #FFD700;
+}
+
+.footer a {
+  color: #FFD700;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 300px;
+  }
+
+  .dish-card {
+    margin-bottom: 20px;
+  }
+}
